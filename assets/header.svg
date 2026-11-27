@@ -1,30 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
-<defs>
-<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".55"/></pattern>
-<radialGradient id="vig" cx="50%" cy="50%" r="70%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".95"/></radialGradient>
-<filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<clipPath id="c1"><rect x="0" y="120" width="1200" height="14"><animate attributeName="y" values="120;180;140;210;120" dur="3.1s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="c2"><rect x="0" y="200" width="1200" height="9"><animate attributeName="y" values="200;130;190;150;200" dur="2.3s" repeatCount="indefinite"/></rect></clipPath>
-</defs>
-<style>
-text{font-family:'Courier New',Courier,monospace}
-.t{font-size:96px;font-weight:700;letter-spacing:10px}
-.g1{animation:j1 3.1s steps(1) infinite}.g2{animation:j2 2.3s steps(1) infinite}
-@keyframes j1{0%,92%{transform:translateX(0)}93%{transform:translateX(-14px)}95%{transform:translateX(9px)}97%{transform:translateX(-4px)}}
-@keyframes j2{0%,88%{transform:translateX(0)}89%{transform:translateX(16px)}92%{transform:translateX(-10px)}}
-.fl{animation:fl 6s infinite}@keyframes fl{0%,96%,100%{opacity:1}97%{opacity:.2}98%{opacity:.9}99%{opacity:.4}}
-.cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
-.s{font-size:15px;letter-spacing:6px;fill:#6b6b6b}
-</style>
-<rect width="1200" height="340" fill="#030303"/>
-<g fill="#1a0000" font-size="11" opacity=".8"><text x="20" y="30">0x7ffd3a2c  48 65 6c 6c 6f 2c 20 66 72 69 65 6e 64</text><text x="830" y="322">SIG 0xDEADBEEF :: TRACE ROUTE LOST</text></g>
-<g class="fl" filter="url(#glow)">
-<text x="600" y="200" text-anchor="middle" class="t" fill="#b30000">n0tfound666</text>
-</g>
-<g clip-path="url(#c1)"><text x="600" y="200" text-anchor="middle" class="t g1" fill="#e6e6e6" opacity=".85">n0tfound666</text></g>
-<g clip-path="url(#c2)"><text x="600" y="200" text-anchor="middle" class="t g2" fill="#00e1ff" opacity=".5">n0tfound666</text></g>
-<line x1="390" y1="240" x2="810" y2="240" stroke="#3a0000"/>
-<text x="600" y="272" text-anchor="middle" class="s">RED TEAM // OFFENSIVE SECURITY<tspan class="cur" fill="#b30000"> _</tspan></text>
-<rect width="1200" height="340" fill="url(#scan)"/>
-<rect width="1200" height="340" fill="url(#vig)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<style>text{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif}</style>
+<rect width="1200" height="260" fill="#0a0a0a"/>
+<rect x="80" y="78" width="4" height="104" fill="#a30000"/>
+<text x="112" y="132" fill="#f2f2f2" font-size="54" font-weight="300" letter-spacing="2">n0tfound666</text>
+<text x="114" y="172" fill="#8c8c8c" font-size="17" letter-spacing="5">OFFENSIVE SECURITY  ·  RED TEAM  ·  EXPLOIT DEVELOPMENT</text>
+<line x1="80" y1="222" x2="1120" y2="222" stroke="#1e1e1e"/>
 </svg>
